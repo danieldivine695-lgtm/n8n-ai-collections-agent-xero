@@ -1,0 +1,15 @@
+{
+  "name": "n8n-ai-collections-agent-xero",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sends staged Xero payment reminders, sorts the replies and pauses reminders for disputes and payment promises.",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "luxon": "^3.7.2"
+  }
+}
